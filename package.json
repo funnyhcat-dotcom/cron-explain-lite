@@ -1,0 +1,21 @@
+{
+  "name": "cron-explain-lite",
+  "version": "0.1.0",
+  "description": "Explain cron expressions in plain English from the terminal.",
+  "type": "module",
+  "bin": {
+    "cron-explain-lite": "bin/cron-explain-lite.js",
+    "cron-explain": "bin/cron-explain-lite.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --test && node bin/cron-explain-lite.js --help && node bin/cron-explain-lite.js '*/15 9-17 * * 1-5' && node bin/cron-explain-lite.js '@daily' --format json > /tmp/cron-explain-lite.json && node -e \"JSON.parse(require('fs').readFileSync('/tmp/cron-explain-lite.json','utf8'))\""
+  },
+  "keywords": ["cron", "crontab", "schedule", "cli", "developer-tools", "devops", "github-actions"],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "git+https://github.com/funnyhcat-dotcom/cron-explain-lite.git" },
+  "bugs": { "url": "https://github.com/funnyhcat-dotcom/cron-explain-lite/issues" },
+  "homepage": "https://github.com/funnyhcat-dotcom/cron-explain-lite#readme"
+}
